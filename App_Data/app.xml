@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="20.00.09" ExportDate="2025-12-02T10:47:57.1783385+01:00">
+<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="22.03.00" ExportDate="2026-12-02T06:45:20.3376535+01:00">
   <Header>
     <App Guid="d073fa80-62b6-4a76-8cf7-cce982a86654" />
     <Language Default="en-us" />
@@ -104,6 +104,143 @@
             <Value Key="InputType" Value="datetime-default" Type="String" />
             <Value Key="Name" Value="Birthday" Type="String" />
             <Value Key="VisibleInEditUI" Value="True" Type="Boolean" />
+          </Entity>
+        </Attribute>
+      </Attributes>
+    </AttributeSet>
+    <AttributeSet StaticName="8acd9fcb-fdf2-4952-80e2-187ce3749a75" Name="TestWithRelationship" Scope="Default" AlwaysShareConfiguration="false">
+      <Attributes>
+        <Attribute StaticName="Title" Type="String" IsTitle="true">
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="290c126d-6518-4385-be58-8e91d92af839" Json="True" KeyNumber="35573">
+            <Value Key="InputType" Value="string-default" Type="String" />
+            <Value Key="Name" Value="Title" Type="String" />
+            <Value Key="VisibleInEditUI" Value="True" Type="Boolean" />
+          </Entity>
+        </Attribute>
+        <Attribute StaticName="ChildThings" Type="Entity" IsTitle="false">
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="ee761eea-f9e8-418d-a0b2-06463cebec6a" Json="True" KeyNumber="35574">
+            <Value Key="CustomJavaScript" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DefaultValue" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Disabled" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DisableTranslation" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="InputType" Value="entity-default" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Name" Value="ChildThings" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Notes" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Placeholder" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Required" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="ValidationRegExJavaScript" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="VisibleInEditUI" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+          </Entity>
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@Entity" AttributeSetName="@Entity" EntityGUID="9c919503-084b-4133-b4fb-059db5916fde" Json="True" KeyNumber="35574">
+            <Value Key="AllowMultiValue" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableAddExisting" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableCreate" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableDelete" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableEdit" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableRemove" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EntityType" Value="TestWithRelationship" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Prefill" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+          </Entity>
+        </Attribute>
+        <Attribute StaticName="MultiThings" Type="Entity" IsTitle="false">
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@All" AttributeSetName="@All" EntityGUID="6002db33-cf10-47fe-9bdc-9bad167acce8" Json="True" KeyNumber="35575">
+            <Value Key="CustomJavaScript" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DefaultValue" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Disabled" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="DisableTranslation" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="InputType" Value="entity-default" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Name" Value="MultiThings" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Notes" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Placeholder" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Required" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="ValidationRegExJavaScript" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="VisibleInEditUI" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+          </Entity>
+          <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@Entity" AttributeSetName="@Entity" EntityGUID="03e5ba8a-fd4d-4564-91b1-4b0c91d3e2d9" Json="True" KeyNumber="35575">
+            <Value Key="AllowMultiValue" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableAddExisting" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableCreate" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableDelete" Value="False" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableEdit" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EnableRemove" Value="True" Type="Boolean">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="EntityType" Value="TestWithRelationship" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
+            <Value Key="Prefill" Value="" Type="String">
+              <Dimension DimensionID="182" ReadOnly="false" />
+            </Value>
           </Entity>
         </Attribute>
       </Attributes>
@@ -1782,6 +1919,194 @@
         <Dimension DimensionID="182" ReadOnly="false" />
       </Value>
       <Value Key="VisualDesignerData" Value="" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="DataPipeline" AttributeSetName="DataPipeline" EntityGUID="4570a596-5020-4111-b494-3e510f778c6e" Json="True">
+      <Value Key="AllowEdit" Value="True" Type="Boolean" />
+      <Value Key="Description" Value="Retrieve data from the backend - basically any other DataSource." Type="String" />
+      <Value Key="HiddenInQueryPicker" Value="True" Type="Boolean" />
+      <Value Key="Name" Value="System.SysData" Type="String" />
+      <Value Key="Params" Value="SysDataSource=[QueryString:SysDataSource]&#xA;SysDataStream=[QueryString:SysDataStream||Default]" Type="String" />
+      <Value Key="StreamsOut" Value="*,Header" Type="String" />
+      <Value Key="StreamWiring" Value="9ca272fb-3778-4ade-bc11-9687ab5d3995:Default&gt;Out:*" Type="String" />
+      <Value Key="TestParameters" Value="[QueryString:SysDataSource_Metadata]=fba0d40d-f6af-4593-9ccb-54cfd73d8217&#xA;[Params:SysDataSource_Scopes]=f134e3c1-f09f-4fbc-85be-de43a64c6eed&#xA;[QueryString:SysDataSource]=ToSic.Eav.DataSources.System.Attributes, ToSic.Eav.DataSources&#xA;[Params:SysDataSource_Never]=398d0b9f-044f-48f7-83ef-307872f7ed93&#xA;[Params:SysDataStream_xx]=Default&#xA;[QueryString:ContentTypeName]=Test" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&quot;ShowDataSourceDetails&quot;:true}" Type="String" />
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="9ca272fb-3778-4ade-bc11-9687ab5d3995" Json="True" KeyGuid="4570a596-5020-4111-b494-3e510f778c6e">
+      <Value Key="Description" Value="" Type="String" />
+      <Value Key="Name" Value="System Data" Type="String" />
+      <Value Key="PartAssemblyAndType" Value="37cf83f7-5e57-4c4a-9798-a7e1440f99b3" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 240,&#xD;&#xA;  &quot;Left&quot;: 440&#xD;&#xA;}" Type="String" />
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="32698880-1c2e-41ab-bcfc-420091d3263f" AttributeSetName="SystemExportDecorator" EntityGUID="d1d0e574-0f40-431f-9255-3b0e3c77317e" Json="True" KeyGuid="4570a596-5020-4111-b494-3e510f778c6e">
+      <Value Key="Configuration" Value="1fac6138-39c7-4ab6-9c54-9cf3e4ffd5ed" Type="Entity" />
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="PermissionConfiguration" AttributeSetName="PermissionConfiguration" EntityGUID="c9c3cb1e-b4bf-4a30-a578-06b2d95e2d1d" Json="True" KeyGuid="4570a596-5020-4111-b494-3e510f778c6e">
+      <Value Key="Condition" Value="SecurityAccessLevel.Edit" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Grant" Value="r" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Identity" Value="" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="PermissionType" Value="" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Title" Value="Allow admins - but internal security checks will restrict it more" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="bc9c742f-3bf7-4266-95a7-3ff09af4006d" Json="True" KeyGuid="bd39799c-4f3b-4184-a991-84ce6a891cbd">
+      <Value Key="Description" Value="" Type="String" />
+      <Value Key="Name" Value="System Data" Type="String" />
+      <Value Key="PartAssemblyAndType" Value="37cf83f7-5e57-4c4a-9798-a7e1440f99b3" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 240,&#xD;&#xA;  &quot;Left&quot;: 460&#xD;&#xA;}" Type="String" />
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="DataPipeline" AttributeSetName="DataPipeline" EntityGUID="bd39799c-4f3b-4184-a991-84ce6a891cbd" Json="True">
+      <Value Key="AllowEdit" Value="True" Type="Boolean" />
+      <Value Key="Description" Value="Retrieve data from the backend - basically any other DataSource." Type="String" />
+      <Value Key="HiddenInQueryPicker" Value="True" Type="Boolean" />
+      <Value Key="Name" Value="Test.SysData.FeatureStates" Type="String" />
+      <Value Key="Params" Value="SysDataSource=[QueryString:SysDataSource]&#xA;SysDataStream=[QueryString:SysDataStream||Default]" Type="String" />
+      <Value Key="StreamsOut" Value="*,Header" Type="String" />
+      <Value Key="StreamWiring" Value="bc9c742f-3bf7-4266-95a7-3ff09af4006d:Default&gt;Out:*" Type="String" />
+      <Value Key="TestParameters" Value="[QueryString:SysDataSource]=9c92f05c-ac1e-419d-8d55-3be46660aaa1&#xA;[QueryString:FeatureId]=PasteImageFromClipboard,InsightsLoggingCustomized" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&quot;ShowDataSourceDetails&quot;:true}" Type="String" />
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="8acd9fcb-fdf2-4952-80e2-187ce3749a75" AttributeSetName="TestWithRelationship" EntityGUID="07c4c9ae-997e-4374-9ca9-c8240e1069d4">
+      <Value Key="Title" Value="Child 1" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="8acd9fcb-fdf2-4952-80e2-187ce3749a75" AttributeSetName="TestWithRelationship" EntityGUID="8913cb1e-a913-45ea-b13e-42ce684a39b0">
+      <Value Key="Title" Value="Child 2" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="8acd9fcb-fdf2-4952-80e2-187ce3749a75" AttributeSetName="TestWithRelationship" EntityGUID="12f5cd57-44c6-4dec-bc05-1b2c051d769c">
+      <Value Key="ChildThings" Value="07c4c9ae-997e-4374-9ca9-c8240e1069d4" Type="Entity" />
+      <Value Key="MultiThings" Value="07c4c9ae-997e-4374-9ca9-c8240e1069d4,8913cb1e-a913-45ea-b13e-42ce684a39b0" Type="Entity" />
+      <Value Key="Title" Value="Main" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="8acd9fcb-fdf2-4952-80e2-187ce3749a75" AttributeSetName="TestWithRelationship" EntityGUID="9cc4ffef-1e20-4557-9adc-eb401bb1b96f">
+      <Value Key="ChildThings" Value="12f5cd57-44c6-4dec-bc05-1b2c051d769c" Type="Entity" />
+      <Value Key="MultiThings" Value="12f5cd57-44c6-4dec-bc05-1b2c051d769c,8913cb1e-a913-45ea-b13e-42ce684a39b0" Type="Entity" />
+      <Value Key="Title" Value="Grandpa 1" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="0451e5b4-fd69-436d-ab1f-3a95556395c4" Json="True" KeyGuid="7de4e3a8-29fd-4162-9e51-06cacabd80bf">
+      <Value Key="Description" Value="" Type="String" />
+      <Value Key="Name" Value="System Data" Type="String" />
+      <Value Key="PartAssemblyAndType" Value="37cf83f7-5e57-4c4a-9798-a7e1440f99b3" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 240,&#xD;&#xA;  &quot;Left&quot;: 440&#xD;&#xA;}" Type="String" />
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="DataPipeline" AttributeSetName="DataPipeline" EntityGUID="7de4e3a8-29fd-4162-9e51-06cacabd80bf" Json="True">
+      <Value Key="AllowEdit" Value="True" Type="Boolean" />
+      <Value Key="Description" Value="Retrieve data from the backend - basically any other DataSource." Type="String" />
+      <Value Key="HiddenInQueryPicker" Value="True" Type="Boolean" />
+      <Value Key="Name" Value="Test.SysData.EntityRelationships" Type="String" />
+      <Value Key="Params" Value="SysDataSource=[QueryString:SysDataSource]&#xA;SysDataStream=[QueryString:SysDataStream||Default]" Type="String" />
+      <Value Key="StreamsOut" Value="*,Header" Type="String" />
+      <Value Key="StreamWiring" Value="0451e5b4-fd69-436d-ab1f-3a95556395c4:Default&gt;Out:*" Type="String" />
+      <Value Key="TestParameters" Value="[QueryString:SysDataSource]=4f5faacb-27bd-4946-ae41-9fe46f9f260c&#xA;[QueryString:Id]=185400&#xA;" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&quot;ShowDataSourceDetails&quot;:true}" Type="String" />
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="9738ea23-b0bf-4c9f-80e2-2ddb635d0a24" Json="True" KeyGuid="3299ea1d-c8b5-414c-9101-6fc170fd9a17">
+      <Value Key="Description" Value="" Type="String" />
+      <Value Key="Name" Value="System Data" Type="String" />
+      <Value Key="PartAssemblyAndType" Value="37cf83f7-5e57-4c4a-9798-a7e1440f99b3" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 380,&#xD;&#xA;  &quot;Left&quot;: 440&#xD;&#xA;}" Type="String" />
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="2815007d-19d9-4c26-85f7-88fb4023a7f4" Json="True" KeyGuid="3299ea1d-c8b5-414c-9101-6fc170fd9a17">
+      <Value Key="Description" Value="" Type="String" />
+      <Value Key="Name" Value="Merge Streams" Type="String" />
+      <Value Key="PartAssemblyAndType" Value="ToSic.Eav.DataSources.StreamMerge, ToSic.Eav.DataSources" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 240,&#xD;&#xA;  &quot;Left&quot;: 400&#xD;&#xA;}" Type="String" />
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="DataPipeline" AttributeSetName="DataPipeline" EntityGUID="3299ea1d-c8b5-414c-9101-6fc170fd9a17" Json="True">
+      <Value Key="AllowEdit" Value="True" Type="Boolean">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Description" Value="Retrieve data from the backend - basically any other DataSource." Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="HiddenInQueryPicker" Value="True" Type="Boolean">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Name" Value="Test.SysData.Asterisk" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Params" Value="SysDataSource=[QueryString:SysDataSource]&#xA;SysDataStream=[QueryString:SysDataStream||Default]" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="StreamsOut" Value="*,Header" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="StreamWiring" Value="9738ea23-b0bf-4c9f-80e2-2ddb635d0a24:Default&gt;2815007d-19d9-4c26-85f7-88fb4023a7f4:Default&#xD;&#xA;2815007d-19d9-4c26-85f7-88fb4023a7f4:Default&gt;Out:*&#xD;&#xA;9738ea23-b0bf-4c9f-80e2-2ddb635d0a24:Default&gt;2815007d-19d9-4c26-85f7-88fb4023a7f4:PleaseRename48055" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="TestParameters" Value="[QueryString:SysDataSource]=9c92f05c-ac1e-419d-8d55-3be46660aaa1&#xA;[QueryString:FeatureId]=PasteImageFromClipboard,InsightsLoggingCustomized" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="VisualDesignerData" Value="{&quot;ShowDataSourceDetails&quot;:true}" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="dbc2688c-2e5f-468c-b544-f1204b32691c" Json="True" KeyGuid="1d4289f2-980e-4922-b137-99c7c37ee2f2">
+      <Value Key="Description" Value="" Type="String" />
+      <Value Key="Name" Value="System Data" Type="String" />
+      <Value Key="PartAssemblyAndType" Value="37cf83f7-5e57-4c4a-9798-a7e1440f99b3" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 240,&#xD;&#xA;  &quot;Left&quot;: 460&#xD;&#xA;}" Type="String" />
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="DataPipeline" AttributeSetName="DataPipeline" EntityGUID="1d4289f2-980e-4922-b137-99c7c37ee2f2" Json="True">
+      <Value Key="AllowEdit" Value="True" Type="Boolean">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Description" Value="Retrieve data from the backend - basically any other DataSource." Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="HiddenInQueryPicker" Value="True" Type="Boolean">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Name" Value="Test.SysData.AppDataMultiStream" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Params" Value="SysDataSource=[QueryString:SysDataSource]&#xA;SysDataStream=[QueryString:SysDataStream||Default]" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="StreamsOut" Value="*,Header" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="StreamWiring" Value="dbc2688c-2e5f-468c-b544-f1204b32691c:Default&gt;Out:*" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="TestParameters" Value="[QueryString:SysDataSource]=abbaaaaa-fc61-4196-8eb6-b7af23cc288aXXX&#xA;[QueryString:SysDataStream]=Test,TestWithRelationship" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="VisualDesignerData" Value="{&quot;ShowDataSourceDetails&quot;:true}" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="PermissionConfiguration" AttributeSetName="PermissionConfiguration" EntityGUID="39d314f0-653d-4574-a83f-c2f2ac6831a6" Json="True" KeyGuid="ca79c11d-0c2e-422a-8bcb-0a89d493ecc0">
+      <Value Key="Condition" Value="SecurityAccessLevel.Edit" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Grant" Value="r" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Identity" Value="" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="PermissionType" Value="" Type="String">
+        <Dimension DimensionID="182" ReadOnly="false" />
+      </Value>
+      <Value Key="Title" Value="Allow Edit (which may not have module context) Read" Type="String">
         <Dimension DimensionID="182" ReadOnly="false" />
       </Value>
     </Entity>
